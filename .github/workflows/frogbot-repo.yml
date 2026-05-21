@@ -21,9 +21,9 @@ jobs:
         uses: actions/checkout@v3
       - uses: jfrog/frogbot@v2
         # [Mandatory if using OIDC authentication protocol instead of JF_ACCESS_TOKEN]
-        # Insert to oidc-provider-name the 'Provider Name' defined in the OIDC integration configured in the JPD
+        # Insert to oidc-provider-name the '' defined in the OIDC integration configured in the JPD
         with:
-           oidc-provider-name: setup-jfrog-cli
+           oidc-provider-name: jfroggithub
            oidc-audience: jfrog-github
         env:
           JF_URL: ${{ vars.JF_URL }}
